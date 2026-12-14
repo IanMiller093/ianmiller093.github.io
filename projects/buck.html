@@ -74,7 +74,8 @@
                     R1 and R2 form a voltage divider that sets a undervoltage lockout network.
                     Essentially, if the voltage going into the EN pin (the voltage that goes
                     through R1 but not R2) crosses a certain threshold, then the IC's shutdown
-                    logic is triggered, protecting the IC from high voltages.
+                    triggers.  This is necessary because the electronics will misbehave at too low of
+                    a voltage.
                 </td>
                 <td>R1: Equation (1), R2: Equation (2)</td>
             </tr>
